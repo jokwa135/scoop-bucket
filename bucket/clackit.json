@@ -1,12 +1,12 @@
 {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "description": "Standalone mechanical keyboard acoustic synthesizer with 22 remastered switch packs",
     "homepage": "https://github.com/jokwa135/clackit",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jokwa135/clackit/releases/download/v1.1.0/CLACKit-1.1.0-windows-x64-portable.zip",
-            "hash": "7778531f348ee74f3e82ce74365a30e65908e6847788508e6c24c6598dbd4321"
+            "url": "https://github.com/jokwa135/clackit/releases/download/v1.1.1/CLACKit-1.1.1-windows-x64-portable.zip",
+            "hash": "b4f3b9bda1775a95dc289cafee44adea817dcc92caedaed9334fcaca1d611b74"
         }
     },
     "bin": "clackit.exe",
